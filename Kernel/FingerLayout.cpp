@@ -140,6 +140,10 @@ CFingerLayout CFingerLayout::getDefault() {
   return CFingerLayout(getDefaultLayout());
 }
 
+CFingerLayout CFingerLayout::make(CLayoutContainer layout) {
+  return CFingerLayout(std::move(layout));
+}
+
 CFinger CFingerLayout::find(CKeyPosition Position) const {
   for (const auto& FingerPair : Layout_) {
     if (FingerPair.second.count(Position) > 0)
@@ -188,9 +192,9 @@ CFingerLayout::CKeyPositionContainer CFingerLayout::getDefaultLeftRing() {
 
 CFingerLayout::CKeyPositionContainer CFingerLayout::getDefaultLeftPinky() {
   return {CKeyPosEnum::AE01, CKeyPosEnum::AE02, CKeyPosEnum::AD01,
-          CKeyPosEnum::AC01, CKeyPosEnum::AB01, CKeyPosEnum::TLDE,
-          CKeyPosEnum::TAB,  CKeyPosEnum::CAPS, CKeyPosEnum::LFSH,
-          CKeyPosEnum::LCTL};
+          CKeyPosEnum::AC01, CKeyPosEnum::AB01, CKeyPosEnum::LSGT,
+          CKeyPosEnum::TLDE, CKeyPosEnum::TAB,  CKeyPosEnum::CAPS,
+          CKeyPosEnum::LFSH, CKeyPosEnum::LCTL};
 }
 
 CFingerLayout::CKeyPositionContainer CFingerLayout::getDefaultRightThumb() {

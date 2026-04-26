@@ -116,12 +116,21 @@ HEADERS += \
   Interface/ModifiersModeController.h \
   Interface/Plotter.h \
   Interface/SeanceView.h \
+  Interface/SettingsMenu.h \
   Interface/SeanceViewController.h \
   Interface/SessionFlusher.h \
   Interface/StatisticsView.h \
   Interface/TextModeController.h \
   Interface/TextModeView.h \
   Interface/TextPrinter.h \
+  Fingers/FingerLayoutController.h \
+  Fingers/FingerLayoutModule.h \
+  Fingers/FingerLayoutState.h \
+  Fingers/FingerLayoutView.h \
+  Fingers/FLModule.h \
+  Fingers/KeyboardScheme.h \
+  Fingers/LShapeButton.h \
+  Fingers/StyleSheet.h \
   Kernel/AnalyticData.h \
   Kernel/AnalyticalModule.h \
   Kernel/FingerLayout.h \
@@ -226,12 +235,18 @@ SOURCES += \
   Interface/ModifiersModeController.cpp \
   Interface/Plotter.cpp \
   Interface/SeanceView.cpp \
+  Interface/SettingsMenu.cpp \
   Interface/SeanceViewController.cpp \
   Interface/SessionFlusher.cpp \
   Interface/StatisticsView.cpp \
   Interface/TextModeController.cpp \
   Interface/TextModeView.cpp \
   Interface/TextPrinter.cpp \
+  Fingers/FingerLayoutController.cpp \
+  Fingers/FingerLayoutModule.cpp \
+  Fingers/FingerLayoutView.cpp \
+  Fingers/FLModule.cpp \
+  Fingers/LShapeButton.cpp \
   Kernel/AnalyticData.cpp \
   Kernel/AnalyticalModule.cpp \
   Kernel/FingerLayout.cpp \
